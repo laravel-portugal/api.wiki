@@ -1,0 +1,22 @@
+* [Home](../wiki)
+* [Installation](../wiki/Installation)
+* [Deploy](../wiki/Deploy)
+
+**API**
+* [Introduction](../wiki/API-Introduction)
+* Tags
+  * [List Tags]()
+* Links
+  * [List Links]()
+  * [Create a Link]()
+* Accounts
+  * [Log in]()
+  * [Log out]()
+  * [Show Account details]()
+  * [Create new Account]()
+* Discussions
+  * Questions
+    * [Create new Question]()
+    * [Update a Question]()
+  * Answers
+    * [Create an Answer]()
