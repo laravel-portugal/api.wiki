@@ -13,8 +13,7 @@ Query    | bool   | deleted       | true/false       | Default: false. If true, 
 ```curl
 curl --request GET \
   --url {base_url}/customers \
-  --header 'accept: application/json' \
-  --header 'authorization: Bearer {access_token}'
+  --header 'accept: application/json'
 ```
 
 ## Response
