@@ -5,7 +5,7 @@ List of a paginated set of stored links.
 Group    | Type   | Name          | Value            | Description
 ----     | ----   | ----          | -----            | -----------
 URL      | GET    |               | /links           | Base endpoint URL.
-Header   | string | accept        | application/json | Indicates the accepted response type.
+Header   | string | Accept        | application/json | Indicates the accepted response type.
 Query    | bool   | deleted       | true/false       | Default: false. If true, deleted resources will be included in the response.
 Query    | int    | page          | 1                | Default: 1. Defined which page of resources to load. Each page is of 15 resources.
 Query    | string | include       | tags             | Include detailed information of any Tag resource associated, under a `tags` key, in the response.
