@@ -20,6 +20,8 @@ curl --request GET \
 
 ## Response
 
+### 200 OK
+
 ```json
 {
   "data": [
