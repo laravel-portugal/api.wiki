@@ -22,6 +22,7 @@ Body     | array[id] | tags          |                  | Required. An array of 
 curl --request POST \
   --url {base_url}/links \
   --header 'accept: application/json' \
+  --header 'content-type: application/json' \
   --data '{
     "link": "string<hostname>",
     "title": "string",
