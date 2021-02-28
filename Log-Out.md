@@ -24,13 +24,3 @@ curl --request POST \
 ### 401 Unauthorized
 
 The request contains an invalid/expired/revoked authentication token.
-
-```json
-{
-  "errors": [
-    {
-      "input": "string",
-    }
-  ]
-}
-```
