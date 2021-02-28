@@ -19,7 +19,9 @@ curl --request POST \
 
 ## Response
 
-### 200 OK
+### 204 No Contant
+
+The request was successful.
 
 ### 401 Unauthorized
 
