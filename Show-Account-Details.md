@@ -1,4 +1,4 @@
-List of all stored tags.
+Shows details of the authenticated user.
 
 ## Request
 
