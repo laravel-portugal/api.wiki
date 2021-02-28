@@ -7,7 +7,7 @@
 * Tags
   * [List Tags](../wiki/List-Tags)
 * Links
-  * [List Links]()
+  * [List Links](../wiki/List-Links)
   * [Create a Link]()
 * Accounts
   * [Log in]()
