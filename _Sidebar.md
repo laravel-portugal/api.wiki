@@ -11,7 +11,7 @@
   * [Create a Link](../wiki/Create-a-Link)
 * Accounts
   * [Log in](../wiki/Log-In)
-  * [Log out]()
+  * [Log out](../wiki/Log-Out)
   * [Show Account details]()
   * [Create new Account]()
 * Discussions
