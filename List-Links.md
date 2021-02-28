@@ -47,7 +47,3 @@ The request was successful.
   }
 }
 ```
-
-### 401 Unauthorized
-
-The `authorization` header contains an invalid or expired JWT.
