@@ -6,7 +6,6 @@ Group    | Type   | Name          | Value            | Description
 ----     | ----   | ----          | -----            | -----------
 URL      | GET    |               | /customers       | Base endpoint URL.
 Header   | string | accept        | application/json | 
-Header   | string | authorization | Bearer           | The authentication Json Web Token.
 Query    | bool   | deleted       | true/false       | Default: false. If true, deleted resources will be included in the response.
 
 ### Example
@@ -37,7 +36,3 @@ The request was successful.
   ]
 }
 ```
-
-### 401 Unauthorized
-
-The `authorization` header contains an invalid or expired JWT.
