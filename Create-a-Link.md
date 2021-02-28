@@ -44,6 +44,10 @@ curl --request POST \
 
 The request was successful.
 
+### 401 Unauthorized
+
+The request contains an invalid/expired/revoked authentication token.
+
 ### 422 Unprocessable Entity
 
 The request failed to pass validation.
