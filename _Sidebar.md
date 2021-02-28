@@ -5,7 +5,7 @@
 **API**
 * [Introduction](../wiki/API-Introduction)
 * Tags
-  * [List Tags]()
+  * [List Tags](../wiki/List-Tags)
 * Links
   * [List Links]()
   * [Create a Link]()
