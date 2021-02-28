@@ -22,6 +22,8 @@ curl --request GET \
 
 ### 200 OK
 
+The request was successful.
+
 ```json
 {
   "data": [
@@ -35,3 +37,7 @@ curl --request GET \
   ]
 }
 ```
+
+### 401 Unauthorized
+
+The `authorization` header contains an invalid or expired JWT.
