@@ -1,7 +1,4 @@
 * [Home](../wiki)
-* Links
-  * [List Links](../wiki/List-Links)
-  * [Create a Link](../wiki/Create-a-Link)
 * Accounts
   * [Log in](../wiki/Log-In)
   * [Log out](../wiki/Log-Out)
