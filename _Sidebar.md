@@ -1,6 +1,4 @@
 * [Home](../wiki)
-* [Installation](../wiki/Installation)
-* [Deploy](../wiki/Deploy)
 
 **API**
 * [Introduction](../wiki/API-Introduction)
