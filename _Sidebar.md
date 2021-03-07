@@ -1,7 +1,5 @@
 * [Home](../wiki)
 
-**API**
-* [Introduction](../wiki/API-Introduction)
 * Tags
   * [List Tags](../wiki/List-Tags)
 * Links
